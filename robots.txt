@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://unbinditlikebindu-afk.github.io/sitemap.xml
